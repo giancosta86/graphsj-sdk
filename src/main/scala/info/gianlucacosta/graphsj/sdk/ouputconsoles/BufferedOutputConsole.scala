@@ -25,6 +25,15 @@ class BufferedOutputConsole extends OutputConsole {
     stringBuilder.append("\n")
 
 
-  def text: String =
+  override def toString: String =
     stringBuilder.toString()
+
+  def withNonEmptyText(textConsumer: (String) => Unit): Unit = {
+    val text =
+      toString
+
+    if (text.nonEmpty) {
+      textConsumer(text)
+    }
+  }
 }
