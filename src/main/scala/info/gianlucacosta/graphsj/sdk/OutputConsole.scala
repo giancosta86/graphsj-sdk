@@ -1,6 +1,7 @@
 package info.gianlucacosta.graphsj.sdk
 
 import info.gianlucacosta.helios.mathutils.Numbers
+import info.gianlucacosta.helios.collections.SmartFormat._
 
 /**
  * Text output console
@@ -39,20 +40,10 @@ trait OutputConsole {
           Numbers.smartString(floating)
 
         case seq: Seq[_] =>
-          seq.mkString(
-            start="[",
-            sep=", ",
-            end="]"
-          )
+          seq.toSmartString
 
         case set: Set[_] =>
-          set
-            .toList
-            .mkString(
-              start="{",
-              sep=", ",
-              end="}"
-            )
+          set.toSmartString
 
         case _ =>
           value.toString
