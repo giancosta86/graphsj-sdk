@@ -1,6 +1,6 @@
 package info.gianlucacosta.graphsj.sdk
 
-import info.gianlucacosta.helios.mathutils.Numbers
+import info.gianlucacosta.helios.maths.DoubleUtils._
 import info.gianlucacosta.helios.collections.CollectionsSmartFormat._
 
 /**
@@ -37,7 +37,7 @@ trait OutputConsole {
     val formattedValue =
       value match {
         case floating: Double =>
-          Numbers.smartString(floating)
+          floating.toSmartString
 
         case seq: Seq[_] =>
           seq.toSmartString

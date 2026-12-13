@@ -1,6 +1,6 @@
 package info.gianlucacosta.graphsj.sdk.scenarios
 
-import info.gianlucacosta.eighthbridge.core.{Graph, UndirectedGraph}
+import info.gianlucacosta.eighthbridge.{Graph, UndirectedGraph}
 import info.gianlucacosta.eighthbridge.fx.{VisualEdge, VisualGraph, VisualVertex}
 import info.gianlucacosta.graphsj.sdk.Scenario
 
