@@ -78,18 +78,16 @@ trait Scenario {
    */
   def createAlgorithm(): Algorithm
 
-
   /**
    * Returns a list of CSS stylesheets to be added to the scene when loading the scenario.
    *
    * Usually, unless you want to introduce very specific customization,
-   * the very first stylesheet to add should be <b>BasicStyles.resourceUrl.toExternalForm</b>,
-   * provided by the EighthBridge library
+   * the very first stylesheet to add should be [[info.gianlucacosta.eighthbridge.fx.DefaultStyles.resourceUrl.toExternalForm]],
+   * provided by the EighthBridge-fx library
    *
    * @return A list of CSS URLs as expected by JavaFX
    */
   def stylesheets: List[String]
-
 
   /**
    * The number of algorithm steps that GraphsJ can perform before asking the user
@@ -99,8 +97,7 @@ trait Scenario {
    *         a confirmation dialog. If a value <= 0 is returned, no confirmation dialog will be shown
    */
   def runStepsBeforePausing: Int
-
-
+  
   override def toString: String =
     name
 }
