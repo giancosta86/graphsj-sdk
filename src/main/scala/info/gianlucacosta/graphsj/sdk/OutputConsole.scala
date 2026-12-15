@@ -52,13 +52,14 @@ trait OutputConsole {
     writeln(s"${description} = ${formattedValue}")
   }
 
-  def writeFramed(text: String, char: Char): Unit = {
+  def writeFramed(text: String, frameChar: Char): Unit = {
     val frameLine =
-      "=" * text.length
+      frameChar * text.length
 
     writeln(frameLine)
     writeln(text)
     writeln(frameLine)
+    writeln()
   }
 
   /**
