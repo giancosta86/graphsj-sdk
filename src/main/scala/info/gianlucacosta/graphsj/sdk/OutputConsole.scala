@@ -76,4 +76,14 @@ trait OutputConsole {
    */
   def writeSubHeader(subHeader: String): Unit =
     writeFramed(subHeader, '-')
+
+  /**
+   * Prints a line that should be emphasized.
+   *
+   * @param line The line to emphasize
+   */
+  def writeEmphasized(line: String): Unit = {
+    writeln()
+    writeln(s"*** ${line} ***")
+  }
 }
