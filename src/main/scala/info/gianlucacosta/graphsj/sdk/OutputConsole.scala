@@ -52,17 +52,29 @@ trait OutputConsole {
     writeln(s"${description} = ${formattedValue}")
   }
 
+  def writeFramed(text: String, char: Char): Unit = {
+    val frameLine =
+      "=" * text.length
+
+    writeln(frameLine)
+    writeln(text)
+    writeln(frameLine)
+  }
+
   /**
    * Prints a header
    *
    * @param header The header text
    */
-  def writeHeader(header: String): Unit = {
-    val headerLine =
-      "-" * header.length
+  def writeHeader(header: String): Unit =
+    writeFramed(header, '=')
 
-    writeln(headerLine)
-    writeln(header)
-    writeln(headerLine)
-  }
+  /**
+   * Prints a subheader.
+   *
+   * @param subHeader The subheader text
+   */
+  def writeSubHeader(subHeader: String): Unit =
+    writeFramed(subHeader, '*')
+
 }
