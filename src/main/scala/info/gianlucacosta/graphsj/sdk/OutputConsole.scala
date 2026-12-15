@@ -75,6 +75,5 @@ trait OutputConsole {
    * @param subHeader The subheader text
    */
   def writeSubHeader(subHeader: String): Unit =
-    writeFramed(subHeader, '*')
-
+    writeFramed(subHeader, '-')
 }
