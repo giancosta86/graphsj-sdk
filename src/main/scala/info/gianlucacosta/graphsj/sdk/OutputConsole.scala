@@ -85,5 +85,6 @@ trait OutputConsole {
   def writeEmphasized(line: String): Unit = {
     writeln()
     writeln(s"*** ${line} ***")
+    writeln()
   }
 }
