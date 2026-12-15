@@ -11,10 +11,8 @@ class BufferedOutputConsole extends OutputConsole {
   private val stringBuilder =
     new StringBuilder
 
-
   override def write(value: Any): Unit =
     stringBuilder.append(value)
-
 
   override def writeln(value: Any): Unit = {
     stringBuilder.append(value)
@@ -23,7 +21,6 @@ class BufferedOutputConsole extends OutputConsole {
 
   override def writeln(): Unit =
     stringBuilder.append("\n")
-
 
   override def toString: String =
     stringBuilder.toString()

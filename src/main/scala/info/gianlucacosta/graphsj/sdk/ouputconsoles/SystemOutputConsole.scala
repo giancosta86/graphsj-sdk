@@ -9,10 +9,8 @@ object SystemOutputConsole extends OutputConsole {
   override def write(value: Any): Unit =
     print(value)
 
-
   override def writeln(value: Any): Unit =
     println(value)
-
 
   override def writeln(): Unit =
     println()
