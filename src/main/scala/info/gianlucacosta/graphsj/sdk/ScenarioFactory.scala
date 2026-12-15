@@ -19,7 +19,6 @@ trait ScenarioFactory {
    */
   def createScenario: Option[Scenario]
 
-
   override def toString: String =
     scenarioName
 }

@@ -97,7 +97,7 @@ trait Scenario {
    *         a confirmation dialog. If a value <= 0 is returned, no confirmation dialog will be shown
    */
   def runStepsBeforePausing: Int
-  
+
   override def toString: String =
     name
 }
