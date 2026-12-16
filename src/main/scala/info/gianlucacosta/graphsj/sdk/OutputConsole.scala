@@ -54,7 +54,7 @@ trait OutputConsole {
 
   def writeFramed(text: String, frameChar: Char): Unit = {
     val frameLine =
-      frameChar * text.length
+      frameChar.toString * text.length
 
     writeln(frameLine)
     writeln(text)
