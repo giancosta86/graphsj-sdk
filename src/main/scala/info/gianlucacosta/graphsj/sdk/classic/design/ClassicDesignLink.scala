@@ -1,0 +1,10 @@
+package info.gianlucacosta.graphsj.sdk.classic.design
+
+import info.gianlucacosta.eighthbridge.facets.HasSelectedSettable
+import info.gianlucacosta.eighthbridge.fx.VisualLink
+import info.gianlucacosta.eighthbridge.fx.facets.HasHandlesSettable
+
+trait ClassicDesignLink
+  extends VisualLink
+  with HasSelectedSettable
+  with HasHandlesSettable
